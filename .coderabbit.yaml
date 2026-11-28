@@ -10,12 +10,12 @@ reviews:
   poem: false
   review_status: true
   auto_review:
-    enabled: true
-    # Draft PRs ARE reviewed. CodeRabbit's default is false, which produces a green
-    # check that means "skipped" rather than "passed" - see a360-web-app PR #653.
-    drafts: true
+    enabled: false
+    # IPI-608: no automatic review; the queue owner requests each one.
+    # IPI-608: no automatic review; the queue owner requests each one.
+    drafts: false
     # The default branch is reviewed automatically; no base_branches override needed here.
-    auto_incremental_review: true
+    auto_incremental_review: false
     # Pause after two reviewed commits so small follow-up pushes cannot exhaust quota.
     auto_pause_after_reviewed_commits: 2
     labels:
